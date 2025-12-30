@@ -6,3 +6,5 @@ Configuration Management Using Git & GitHub
 5. Push Changes to Remote Repository
 6. Pull Changes from Remote Repository
 7. Merge Branches
+8. Pulling From Feature Development to Main
+Trying to Merge Feature Development to Main
